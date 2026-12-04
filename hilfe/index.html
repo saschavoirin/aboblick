@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Hilfe und Kontakt zur iPhone-App AboBlick: Antworten zu Erinnerungen, Widgets, Währung, Backup und zum Löschen deiner Daten.">
+<title>Hilfe – AboBlick</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f3f5f7;
+    --text: #1b1d1f;
+    --muted: #50575e;
+    --border: #c9cfd6;
+    --link: #0a58a6;
+    --accent: #0a6b4f;
+
+
+
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121416;
+      --surface: #1d2125;
+      --text: #e9ecef;
+      --muted: #b3bac2;
+      --border: #3d444c;
+      --link: #8fbcff;
+      --accent: #6fd6b0;
+
+
+
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: 1rem;
+  }
+
+  body {
+    margin: 0;
+    padding: 1.5rem 1.125rem 4rem;
+    background: var(--bg);
+    color: var(--text);
+    font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+
+  main, footer {
+    max-width: 42rem;
+    margin: 0 auto;
+  }
+
+  h1, h2, h3 {
+    line-height: 1.25;
+    hyphens: manual;
+    text-wrap: balance;
+  }
+  h1 {
+    margin: 0 0 0.25rem;
+    font-size: 1.875rem;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    margin: 2.5rem 0 0.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+    font-size: 1.3125rem;
+  }
+  h3 {
+    margin: 1.5rem 0 0.25rem;
+    font-size: 1.0625rem;
+  }
+
+  p, ul, ol, address { margin: 0 0 1rem; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin-bottom: 0.4rem; }
+  li > ul { margin-top: 0.4rem; margin-bottom: 0; }
+  address { font-style: normal; }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  .subtitle {
+    margin-bottom: 1.5rem;
+    color: var(--muted);
+  }
+
+  .summary {
+    margin: 0 0 1.5rem;
+    padding: 1rem 1.125rem;
+    border-left: 4px solid var(--accent);
+    border-radius: 0 0.5rem 0.5rem 0;
+    background: var(--surface);
+  }
+  .summary h2 {
+    margin: 0 0 0.5rem;
+    padding: 0;
+    border: 0;
+    font-size: 1.125rem;
+  }
+  .summary ul { margin-bottom: 0; }
+
+  nav {
+    margin-bottom: 0.5rem;
+    padding: 1rem 1.125rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+  }
+  nav h2 {
+    margin: 0 0 0.5rem;
+    padding: 0;
+    border: 0;
+    font-size: 1rem;
+  }
+  nav ol { margin-bottom: 0; }
+  nav li { margin-bottom: 0.2rem; }
+
+  .path {
+    font-weight: 600;
+    hyphens: none;
+  }
+
+  .note {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--surface);
+  }
+
+  /* Fragen und Antworten */
+  .faq h3 { font-size: 1.125rem; margin-top: 2rem; }
+
+  /* (aus der Datenschutzseite übernommen) Widerspruchsrecht: nach Art. 21 Abs. 4 DSGVO getrennt von den übrigen Informationen. */
+  .objection {
+    margin: 1.5rem 0;
+    padding: 1rem 1.125rem;
+    border: 2px solid var(--accent);
+    border-radius: 0.5rem;
+  }
+  .objection h3 { margin-top: 0; }
+  .objection p:last-child { margin-bottom: 0; }
+
+
+  .stand {
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+  }
+
+  footer {
+    margin-top: 2.5rem;
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+
+  @media (min-width: 40rem) {
+    body { padding-top: 3rem; }
+    h1 { font-size: 2.25rem; }
+  }
+
+  @media print {
+    :root {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --text: #000000;
+      --muted: #333333;
+      --border: #999999;
+      --link: #000000;
+      --accent: #000000;
+
+
+
+    }
+    @page { margin: 2cm; }
+    body {
+      padding: 0;
+      font-size: 11pt;
+      line-height: 1.45;
+    }
+    main, footer { max-width: none; }
+    nav { display: none; }
+    h1 { font-size: 20pt; }
+    h2 { font-size: 13pt; margin-top: 1.5rem; padding-top: 0.75rem; }
+    h2, h3 { break-after: avoid; }
+    p, li, address, .summary, .note, .objection { break-inside: avoid; }
+    .summary { border: 1px solid #999999; border-left-width: 4px; }
+    a { text-decoration: none; }
+    a[href^="http"]::after {
+      content: " (" attr(href) ")";
+      font-size: 0.9em;
+      word-break: break-all;
+    }
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <h1>Hilfe</h1>
+  <p class="subtitle">zur iPhone-App „AboBlick“</p>
+
+  <section class="summary" aria-labelledby="kontakt">
+    <h2 id="kontakt">Kontakt</h2>
+    <p>Du hast eine Frage, einen Fehler gefunden oder einen Wunsch? Schreib mir eine E-Mail an <a href="mailto:minski@web.de">minski@web.de</a>.</p>
+    <p>Bei einem Fehler hilft es mir, wenn du dazuschreibst, was du getan hast, was du erwartet hast und was stattdessen passiert ist, dazu dein iPhone-Modell und die iOS-Version. Die Version von AboBlick steht in der App unter <span class="path">Zahnrad › Über › Version</span>.</p>
+    <p>Deine Abo-Einträge kann ich nicht sehen: AboBlick speichert sie nur lokal auf deinem iPhone und überträgt nichts an mich.</p>
+  </section>
+
+  <nav aria-labelledby="inhalt">
+    <h2 id="inhalt">Häufige Fragen</h2>
+    <ol>
+      <li><a href="#erinnerung">Die Erinnerung kommt nicht</a></li>
+      <li><a href="#widget">Das Widget zeigt nichts oder alte Werte</a></li>
+      <li><a href="#waehrung">Wie ändere ich die Währung?</a></li>
+      <li><a href="#pausieren">Wie pausiere ich ein Abo?</a></li>
+      <li><a href="#geraetewechsel">Kommen meine Abos auf ein neues iPhone mit?</a></li>
+      <li><a href="#loeschen">Wie lösche ich meine Daten?</a></li>
+      <li><a href="#grenzen">Was AboBlick nicht kann</a></li>
+    </ol>
+  </nav>
+
+  <section class="faq" aria-labelledby="fragen">
+    <h2 id="fragen">Fragen und Antworten</h2>
+
+    <h3 id="erinnerung">1. Die Erinnerung kommt nicht</h3>
+    <p>Erinnerungen sind lokale Mitteilungen deines iPhones. Sie kommen immer um 9 Uhr morgens, nicht sofort nach dem Sichern. Wenn eine Erinnerung ausbleibt, prüfe bitte der Reihe nach:</p>
+    <ul>
+      <li><strong>Mitteilungen erlaubt?</strong> In der App unter <span class="path">Zahnrad › Mitteilungen</span> muss der Status „Erlaubt“ sein. Sonst in den iOS-Einstellungen unter <span class="path">Einstellungen › Mitteilungen › AboBlick</span> einschalten.</li>
+      <li><strong>Erinnerung beim Abo eingeschaltet?</strong> Öffne das Abo: „Vor der Abbuchung erinnern“ muss an sein. Bei „Erinnern“ wählst du, wie viele Tage vorher.</li>
+      <li><strong>Abo pausiert?</strong> Pausierte Abos lösen keine Erinnerungen aus.</li>
+      <li><strong>Fokus aktiv?</strong> Ein Fokus wie „Nicht stören“ oder „Schlafen“ kann Mitteilungen stumm zustellen. Sie stehen dann in der Mitteilungszentrale.</li>
+      <li><strong>App lange nicht geöffnet?</strong> AboBlick plant die nächsten Erinnerungen im Voraus (bis zu 60) und frischt sie bei jedem Öffnen der App auf. Wenn du sehr viele Abos hast, öffne die App gelegentlich.</li>
+    </ul>
+
+    <h3 id="widget">2. Das Widget zeigt nichts oder alte Werte</h3>
+    <ul>
+      <li>Steht im Widget „Noch keine Abos“, ist in der App noch kein Abo eingetragen. Steht dort „Alle Abos pausiert“ oder „Keine anstehenden Abbuchungen“, sind alle deine Abos pausiert.</li>
+      <li>Öffne AboBlick einmal. Nach jeder Änderung in der App wird das Widget aktualisiert; iOS kann dafür einen Moment brauchen.</li>
+      <li>Hilft das nicht, entferne das Widget und füge es neu hinzu: eine freie Stelle auf dem Home-Bildschirm gedrückt halten, auf „Bearbeiten“ und „Widget hinzufügen“ tippen und nach „AboBlick“ suchen.</li>
+      <li>Für den Sperrbildschirm: Sperrbildschirm gedrückt halten und auf „Anpassen“ tippen. Das rechteckige Widget fügst du im Feld unter der Uhr hinzu, das einzeilige über die Datumszeile oberhalb der Uhr.</li>
+    </ul>
+
+    <h3 id="waehrung">3. Wie ändere ich die Währung?</h3>
+    <p>Tippe in der Liste oben links auf das Zahnrad und wähle unter „Währung“ die gewünschte Währung. AboBlick führt alle Beträge in dieser einen Währung. Umgerechnet wird nicht: Aus 9,99 € werden beim Wechsel 9,99 CHF.</p>
+
+    <h3 id="pausieren">4. Wie pausiere ich ein Abo?</h3>
+    <p>Wische die Zeile in der Liste nach rechts, oder öffne das Abo und schalte „Pausiert“ ein. Pausierte Abos zählen nicht zu den Summen und lösen keine Erinnerungen aus. Fortsetzen geht auf demselben Weg.</p>
+
+    <h3 id="geraetewechsel">5. Kommen meine Abos auf ein neues iPhone mit?</h3>
+    <p>AboBlick gleicht keine Daten zwischen Geräten ab. Deine Einträge sind aber im Backup deines iPhones enthalten (iCloud-Backup oder Backup auf dem Computer) und ziehen mit um, wenn du das neue iPhone aus einem Backup oder direkt vom alten Gerät einrichtest. Nach dem Umzug öffne die App einmal, damit die Erinnerungen neu geplant werden.</p>
+
+    <h3 id="loeschen">6. Wie lösche ich meine Daten?</h3>
+    <ul>
+      <li><strong>Ein einzelnes Abo:</strong> Zeile nach links wischen und auf „Löschen“ tippen, oder das Abo öffnen und unten auf „Abo löschen“ tippen.</li>
+      <li><strong>Alles:</strong> Lösche die App von deinem iPhone. Damit sind alle Einträge, Einstellungen und geplanten Erinnerungen von deinem Gerät entfernt.</li>
+    </ul>
+    <p>Ältere Backups deines iPhones können die Einträge noch enthalten, bis du sie löschst oder sie durch neuere ersetzt werden.</p>
+
+    <h3 id="grenzen">7. Was AboBlick nicht kann</h3>
+    <p>AboBlick ist eine Liste, die du selbst führst. Die App hat keinen Zugang zu deinem Bankkonto, erkennt Abos nicht automatisch und kann keine Abos für dich kündigen. Sie rechnet die Kosten zusammen und erinnert dich vor der nächsten Abbuchung.</p>
+  </section>
+
+  <section aria-labelledby="datenschutz">
+    <h2 id="datenschutz">Datenschutz</h2>
+    <p>Was mit deinen Daten geschieht, auch wenn du mir eine E-Mail schreibst oder diese Seite aufrufst, steht in der <a href="../datenschutz/index.html">Datenschutzerklärung</a>.</p>
+  </section>
+
+  <section aria-labelledby="impressum">
+    <h2 id="impressum">Impressum</h2>
+    <address>
+      Sascha Voirin<br>
+      Mettmanner Str. 213<br>42549 Velbert<br>Deutschland<br>
+      E-Mail: <a href="mailto:minski@web.de">minski@web.de</a>
+    </address>
+  </section>
+</main>
+
+<footer>
+  <p><a href="../datenschutz/index.html">Datenschutzerklärung</a> · <a href="#impressum">Impressum</a></p>
+</footer>
+
+</body>
+</html>

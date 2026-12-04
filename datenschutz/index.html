@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Datenschutzerklärung der iPhone-App AboBlick: AboBlick speichert alle Daten nur lokal auf deinem Gerät. Kein Konto, kein Server, kein Tracking, keine Werbung.">
+<title>Datenschutzerklärung – AboBlick</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f3f5f7;
+    --text: #1b1d1f;
+    --muted: #50575e;
+    --border: #c9cfd6;
+    --link: #0a58a6;
+    --accent: #0a6b4f;
+
+
+
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121416;
+      --surface: #1d2125;
+      --text: #e9ecef;
+      --muted: #b3bac2;
+      --border: #3d444c;
+      --link: #8fbcff;
+      --accent: #6fd6b0;
+
+
+
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: 1rem;
+  }
+
+  body {
+    margin: 0;
+    padding: 1.5rem 1.125rem 4rem;
+    background: var(--bg);
+    color: var(--text);
+    font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+
+  main, footer {
+    max-width: 42rem;
+    margin: 0 auto;
+  }
+
+  h1, h2, h3 {
+    line-height: 1.25;
+    hyphens: manual;
+    text-wrap: balance;
+  }
+  h1 {
+    margin: 0 0 0.25rem;
+    font-size: 1.875rem;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    margin: 2.5rem 0 0.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+    font-size: 1.3125rem;
+  }
+  h3 {
+    margin: 1.5rem 0 0.25rem;
+    font-size: 1.0625rem;
+  }
+
+  p, ul, ol, address { margin: 0 0 1rem; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin-bottom: 0.4rem; }
+  li > ul { margin-top: 0.4rem; margin-bottom: 0; }
+  address { font-style: normal; }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  .subtitle {
+    margin-bottom: 1.5rem;
+    color: var(--muted);
+  }
+
+  .summary {
+    margin: 0 0 1.5rem;
+    padding: 1rem 1.125rem;
+    border-left: 4px solid var(--accent);
+    border-radius: 0 0.5rem 0.5rem 0;
+    background: var(--surface);
+  }
+  .summary h2 {
+    margin: 0 0 0.5rem;
+    padding: 0;
+    border: 0;
+    font-size: 1.125rem;
+  }
+  .summary ul { margin-bottom: 0; }
+
+  nav {
+    margin-bottom: 0.5rem;
+    padding: 1rem 1.125rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+  }
+  nav h2 {
+    margin: 0 0 0.5rem;
+    padding: 0;
+    border: 0;
+    font-size: 1rem;
+  }
+  nav ol { margin-bottom: 0; }
+  nav li { margin-bottom: 0.2rem; }
+
+  .path {
+    font-weight: 600;
+    hyphens: none;
+  }
+
+  .note {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--surface);
+  }
+
+  /* Widerspruchsrecht: nach Art. 21 Abs. 4 DSGVO getrennt von den übrigen Informationen. */
+  .objection {
+    margin: 1.5rem 0;
+    padding: 1rem 1.125rem;
+    border: 2px solid var(--accent);
+    border-radius: 0.5rem;
+  }
+  .objection h3 { margin-top: 0; }
+  .objection p:last-child { margin-bottom: 0; }
+
+
+  .stand {
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+  }
+
+  footer {
+    margin-top: 2.5rem;
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+
+  @media (min-width: 40rem) {
+    body { padding-top: 3rem; }
+    h1 { font-size: 2.25rem; }
+  }
+
+  @media print {
+    :root {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --text: #000000;
+      --muted: #333333;
+      --border: #999999;
+      --link: #000000;
+      --accent: #000000;
+
+
+
+    }
+    @page { margin: 2cm; }
+    body {
+      padding: 0;
+      font-size: 11pt;
+      line-height: 1.45;
+    }
+    main, footer { max-width: none; }
+    nav { display: none; }
+    h1 { font-size: 20pt; }
+    h2 { font-size: 13pt; margin-top: 1.5rem; padding-top: 0.75rem; }
+    h2, h3 { break-after: avoid; }
+    p, li, address, .summary, .note, .objection { break-inside: avoid; }
+    .summary { border: 1px solid #999999; border-left-width: 4px; }
+    a { text-decoration: none; }
+    a[href^="http"]::after {
+      content: " (" attr(href) ")";
+      font-size: 0.9em;
+      word-break: break-all;
+    }
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <h1>Datenschutzerklärung</h1>
+  <p class="subtitle">für die iPhone-App „AboBlick“</p>
+
+  <section class="summary" aria-labelledby="kurz">
+    <h2 id="kurz">Das Wichtigste in Kürze</h2>
+    <ul>
+      <li>AboBlick speichert alles, was du einträgst, nur lokal auf deinem iPhone und überträgt nichts an mich oder an Dritte.</li>
+      <li>Es gibt kein Konto und keinen Server.</li>
+      <li>Ob deine Einträge in ein Backup deines iPhones gelangen, zum Beispiel in ein iCloud-Backup bei Apple, bestimmst du selbst (siehe <a href="#backups">Abschnitt 6</a>).</li>
+      <li>Die App enthält keine Werbung, kein Tracking und keine Analyse-Werkzeuge.</li>
+      <li>Erinnerungen sind lokale Mitteilungen, die dein iPhone selbst erzeugt.</li>
+      <li>Du kannst alle Daten jederzeit löschen: einzeln in der App oder vollständig, indem du die App löschst.</li>
+    </ul>
+  </section>
+
+  <nav aria-labelledby="inhalt">
+    <h2 id="inhalt">Inhalt</h2>
+    <ol>
+      <li><a href="#verantwortlicher">Verantwortlicher</a></li>
+      <li><a href="#grundsatz">Keine Übertragung, kein Konto, kein Tracking</a></li>
+      <li><a href="#speicherung">Was die App speichert und wo</a></li>
+      <li><a href="#widget">Widget</a></li>
+      <li><a href="#mitteilungen">Mitteilungen (Erinnerungen)</a></li>
+      <li><a href="#backups">Backups und Gerätewechsel</a></li>
+      <li><a href="#apple">App Store und Apple</a></li>
+      <li><a href="#kontakt">Kontakt per E-Mail</a></li>
+      <li><a href="#webseite">Diese Webseite</a></li>
+      <li><a href="#loeschen">Daten löschen</a></li>
+      <li><a href="#rechte">Deine Rechte</a></li>
+      <li><a href="#aenderungen">Änderungen dieser Datenschutzerklärung</a></li>
+    </ol>
+  </nav>
+
+  <section aria-labelledby="verantwortlicher">
+    <h2 id="verantwortlicher">1. Verantwortlicher</h2>
+    <p>Verantwortlich für die App „AboBlick“ und für diese Seite im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+    <address>
+      Sascha Voirin<br>
+      Mettmanner Str. 213<br>42549 Velbert<br>Deutschland<br>
+      E-Mail: <a href="mailto:minski@web.de">minski@web.de</a>
+    </address>
+    <p>Wenn in diesem Text von „ich“ oder „mir“ die Rede ist, ist damit die oben genannte Person gemeint, die AboBlick entwickelt hat und anbietet.</p>
+  </section>
+
+  <section aria-labelledby="grundsatz">
+    <h2 id="grundsatz">2. Keine Übertragung, kein Konto, kein Tracking</h2>
+    <p>AboBlick ist so gebaut, dass ich keine Daten von dir erhalte. Im Einzelnen:</p>
+    <ul>
+      <li><strong>Kein Konto:</strong> Du musst dich nirgends registrieren oder anmelden.</li>
+      <li><strong>Kein Server:</strong> Die App baut selbst keine Verbindung ins Internet auf. Es gibt keinen Dienst von mir, an den Daten geschickt werden könnten.</li>
+      <li><strong>Keine Weitergabe:</strong> Die App übermittelt keine Daten an mich oder an Dritte.</li>
+      <li><strong>Kein Tracking, keine Werbung, keine Analyse:</strong> Die App enthält keine Werbung, keine Werbe-Kennungen, keine Statistik- oder Analyse-Werkzeuge und keine Programmteile anderer Anbieter.</li>
+      <li><strong>Keine weiteren Zugriffe:</strong> Die App greift nicht auf Standort, Kontakte, Kalender, Fotos, Kamera, Mikrofon oder Gesundheitsdaten zu.</li>
+    </ul>
+    <p>Nur wenn du in den Einstellungen der App auf „Datenschutzerklärung“ oder auf die Kontaktadresse tippst, verlässt du die App: Dann öffnet dein iPhone diese Seite im Browser oder eine neue Nachricht in deinem E-Mail-Programm. Was dabei gilt, steht in den Abschnitten <a href="#kontakt">8</a> und <a href="#webseite">9</a>.</p>
+  </section>
+
+  <section aria-labelledby="speicherung">
+    <h2 id="speicherung">3. Was die App speichert und wo</h2>
+    <p>AboBlick speichert nur das, was du selbst eingibst, und ein paar Einstellungen:</p>
+    <ul>
+      <li><strong>Deine Abo-Einträge:</strong> Name, Preis, Abrechnungsrhythmus, Kategorie, Datum der ersten Abbuchung, ob und wie viele Tage vorher du erinnert werden möchtest, ob das Abo pausiert ist, und deine Notizen. Dazu kommen eine zufällige interne Kennung und das Datum, an dem du den Eintrag angelegt hast.</li>
+      <li><strong>Einstellungen:</strong> die gewählte Währung und die Sortierung der Liste.</li>
+      <li><strong>Erinnerungsprotokoll:</strong> eine kurze Liste, für welche Abbuchungen bereits eine Erinnerung geplant wurde (interne Kennung des Eintrags, Tag der Abbuchung und Zeitpunkt der Erinnerung). So erinnert dich die App nicht doppelt. Einträge, deren Erinnerung länger als 60 Tage zurückliegt, entfernt die App, sobald du sie das nächste Mal öffnest oder ein Abo änderst.</li>
+    </ul>
+    <p>Das Feld „Notizen“ ist ein freies Textfeld. Was du dort einträgst, zum Beispiel eine Kündigungsfrist oder eine Kundennummer, entscheidest allein du.</p>
+
+    <h3>Speicherort</h3>
+    <p>Die App speichert alle diese Daten nur lokal auf deinem iPhone: im Speicherbereich der App und in einem Speicherbereich, den sich die App mit ihrem eigenen Widget teilt. Andere Apps können darauf nicht zugreifen. Die Daten sind durch die üblichen Schutzmechanismen von iOS geschützt, also zum Beispiel durch die Code-Sperre deines Geräts, wenn du eine eingerichtet hast.</p>
+    <p>Ich habe keinen Zugriff auf diese Daten und kann sie weder einsehen noch wiederherstellen. Eine Verarbeitung deiner Einträge durch mich findet nicht statt. In ein Backup deines iPhones können die Daten gelangen, wenn du Backups eingeschaltet hast; das beschreibt <a href="#backups">Abschnitt 6</a>.</p>
+  </section>
+
+  <section aria-labelledby="widget">
+    <h2 id="widget">4. Widget</h2>
+    <p>Wenn du das Widget von AboBlick zum Home-Bildschirm oder zum Sperrbildschirm hinzufügst, liest es deine Abo-Einträge aus dem gemeinsamen Speicherbereich und zeigt deine monatlichen Kosten und die nächsten Abbuchungen an. Auch das geschieht nur auf deinem Gerät.</p>
+    <p>Bedenke, dass diese Angaben dann für alle sichtbar sind, die auf deinen Bildschirm schauen können. Du kannst das Widget jederzeit wieder entfernen.</p>
+  </section>
+
+  <section aria-labelledby="mitteilungen">
+    <h2 id="mitteilungen">5. Mitteilungen (Erinnerungen)</h2>
+    <p>Auf Wunsch erinnert dich AboBlick vor einer Abbuchung. Dafür nutzt die App <strong>lokale Mitteilungen</strong>: Sie werden auf deinem iPhone geplant und von iOS zum geplanten Zeitpunkt angezeigt. Es gibt keinen Push-Dienst von mir, und für die Erinnerungen wird nichts über das Internet gesendet.</p>
+    <p>Eine Erinnerung enthält den Namen des Abos, den Preis und das Datum der Abbuchung. Je nach deinen iOS-Einstellungen kann sie auch auf dem Sperrbildschirm und auf einer gekoppelten Apple Watch erscheinen. Die Weitergabe an die Apple Watch übernimmt iOS; die App selbst sendet dafür nichts.</p>
+    <p>iOS fragt dich um Erlaubnis, bevor AboBlick Mitteilungen anzeigen darf. Du kannst diese Erlaubnis jederzeit ändern oder zurücknehmen, in den iOS-Einstellungen unter <span class="path">Einstellungen › Mitteilungen › AboBlick</span>. Ohne Erlaubnis gibt es keine Erinnerungen; alles andere in der App funktioniert weiterhin.</p>
+  </section>
+
+  <section aria-labelledby="backups">
+    <h2 id="backups">6. Backups und Gerätewechsel</h2>
+    <p>AboBlick selbst gleicht keine Daten über iCloud oder einen anderen Dienst ab. Deine Einträge liegen aber in einem Bereich deines iPhones, den iOS standardmäßig in Geräte-Backups aufnimmt. Das bedeutet:</p>
+    <ul>
+      <li>Wenn du <strong>iCloud-Backup</strong> eingeschaltet hast, können deine Einträge und Einstellungen Teil des Backups sein, das dein iPhone bei Apple speichert.</li>
+      <li>Wenn du dein iPhone <strong>auf einem Computer sicherst</strong>, können sie in diesem Backup enthalten sein.</li>
+      <li>Wenn du Daten <strong>auf ein neues iPhone überträgst</strong>, können sie dabei mit umziehen.</li>
+    </ul>
+    <p>Ob und wie gesichert wird, legst allein du in den Einstellungen deines Geräts und deines Apple-Accounts fest, zum Beispiel unter <span class="path">Einstellungen › dein Name › iCloud › iCloud-Backup</span>. Dort kannst du auch einzelne Apps vom iCloud-Backup ausnehmen. Für diese Backups ist Apple beziehungsweise bist du selbst verantwortlich; ich habe darauf keinen Zugriff.</p>
+  </section>
+
+  <section aria-labelledby="apple">
+    <h2 id="apple">7. App Store und Apple</h2>
+    <p>Du lädst AboBlick über den App Store von Apple. Dabei verarbeitet Apple in eigener Verantwortung Daten, zum Beispiel zu deinem Apple-Account, zu deinem Gerät und zum Download. Darauf habe ich keinen Einfluss. Apple teilt mir nicht mit, wer die App geladen hat.</p>
+    <p>Apple stellt Entwicklern zusammengefasste Statistiken zur Verfügung, etwa wie oft eine App geladen wurde. Wenn du auf deinem iPhone zugestimmt hast, Analysedaten mit App-Entwicklern zu teilen, kann Apple mir außerdem Absturz- und Diagnoseberichte sowie Nutzungsstatistiken zur App bereitstellen. Nach Angaben von Apple geschieht das in einer Form, die dich nicht persönlich identifiziert. Deine Abo-Einträge sind nicht Teil dieser Berichte.</p>
+    <p>Du kannst diese Freigabe jederzeit ändern unter <span class="path">Einstellungen › Datenschutz &amp; Sicherheit › Analyse &amp; Verbesserungen › Mit App-Entwicklern teilen</span>.</p>
+    <p>Wie Apple mit Daten umgeht, beschreibt Apple selbst:</p>
+    <ul>
+      <li><a href="https://www.apple.com/de/legal/privacy/" rel="noopener noreferrer">Datenschutzrichtlinie von Apple</a></li>
+      <li><a href="https://www.apple.com/legal/privacy/data/de/app-store/" rel="noopener noreferrer">Apple: App Store &amp; Datenschutz</a></li>
+      <li><a href="https://www.apple.com/legal/privacy/data/de/device-analytics/" rel="noopener noreferrer">Apple: Geräteanalyse &amp; Datenschutz</a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="kontakt">
+    <h2 id="kontakt">8. Kontakt per E-Mail</h2>
+    <p>Die App sendet von sich aus keine E-Mails. Wenn du mir schreibst, zum Beispiel an <a href="mailto:minski@web.de">minski@web.de</a>, erhalte ich deine E-Mail-Adresse und alles, was du mir in der Nachricht mitteilst. Ich verwende diese Angaben, um deine Anfrage zu beantworten.</p>
+    <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO: mein berechtigtes Interesse, Anfragen zu beantworten. Du kannst dieser Verarbeitung widersprechen (siehe <a href="#widerspruch">Widerspruchsrecht</a> in Abschnitt 11). Ich lösche die Nachricht, sobald dein Anliegen erledigt ist, es sei denn, ich bin gesetzlich verpflichtet, sie länger aufzubewahren.</p>
+    <p>Mein Postfach liegt bei WEB.DE, einem Dienst der 1&amp;1 Mail &amp; Media GmbH mit Sitz in Montabaur, Deutschland. Der Anbieter verarbeitet deine E-Mail-Adresse und den Inhalt deiner Nachricht, um sie zuzustellen und im Postfach zu speichern. WEB.DE gibt an, E-Mails in Rechenzentren in Deutschland zu speichern. Für den Versand über dein eigenes Postfach gelten zusätzlich die Bedingungen deines E-Mail-Anbieters. <a href="https://agb-server.web.de/datenschutz/">Datenschutzhinweise von WEB.DE</a>.</p>
+  </section>
+
+  <section aria-labelledby="webseite">
+    <h2 id="webseite">9. Diese Webseite</h2>
+    <p>Diese Seite setzt keine Cookies und enthält keine Skripte, keine Zählpixel und keine Analyse-Werkzeuge. Sie lädt keine Schriften, Bilder oder anderen Inhalte von fremden Servern. Alles in diesem Abschnitt gilt genauso für die Hilfe-Seite zu AboBlick, die beim selben Anbieter liegt.</p>
+    <p>Diese Seiten werden über GitHub Pages bereitgestellt. Beim Aufruf erhält GitHub die IP-Adresse deines Geräts und speichert sie zum Schutz des Dienstes. Deine Abo-Einträge werden dabei nicht übertragen. GitHub nennt für die Aufbewahrung als Kriterien den Verarbeitungszweck und gesetzliche Pflichten. Zeitangaben speziell für die IP-Protokolle der Pages-Webseiten veröffentlicht GitHub in den verlinkten Hinweisen nicht. <a href="https://docs.github.com/de/pages/getting-started-with-github-pages/what-is-github-pages#datensammlung">Angaben von GitHub Pages zur Datenerfassung</a>.</p>
+    <p>GitHub nennt als Kontaktstellen GitHub B.V. in Amsterdam (Niederlande) und GitHub, Inc. in San Francisco (USA). Daten können auch in den USA verarbeitet werden. GitHub beschreibt für internationale Übermittlungen die EU-Standardvertragsklauseln und seine Teilnahme am EU-US Data Privacy Framework. <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+    <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO: das berechtigte Interesse an einem sicheren und stabilen Betrieb der Seite. Du kannst dieser Verarbeitung widersprechen (siehe <a href="#widerspruch">Widerspruchsrecht</a> in Abschnitt 11). Ich führe diese Daten nicht mit anderen Daten zusammen.</p>
+    <p>Die Links zu Apple in Abschnitt 7 führen zu Seiten von Apple. Erst wenn du einen solchen Link anklickst, erhält Apple Daten von dir.</p>
+  </section>
+
+  <section aria-labelledby="loeschen">
+    <h2 id="loeschen">10. Daten löschen</h2>
+    <p>Du hast deine Daten vollständig selbst in der Hand:</p>
+    <ul>
+      <li><strong>Einzelne Einträge:</strong> Wische in der Liste einen Eintrag nach links und tippe auf „Löschen“, oder öffne den Eintrag und tippe auf „Abo löschen“. Noch ausstehende Erinnerungen zu diesem Eintrag werden dabei ebenfalls entfernt. Bereits angezeigte Mitteilungen bleiben in der Mitteilungszentrale, bis du sie dort löschst. Der zugehörige Vermerk im Erinnerungsprotokoll (siehe <a href="#speicherung">Abschnitt 3</a>) enthält keinen Namen und keinen Preis; die App entfernt ihn nach der dort genannten Frist.</li>
+      <li><strong>Alles auf einmal:</strong> Lösche die App von deinem iPhone. Damit werden alle Einträge, Einstellungen und geplanten Erinnerungen von deinem Gerät entfernt.</li>
+    </ul>
+    <p class="note">Wenn du Backups deines iPhones angelegt hast (siehe <a href="#backups">Abschnitt 6</a>), können ältere Backups deine Einträge noch enthalten, bis du sie löschst oder sie durch neuere ersetzt werden. Backups verwaltest du in den Einstellungen deines Geräts beziehungsweise auf deinem Computer.</p>
+  </section>
+
+  <section aria-labelledby="rechte">
+    <h2 id="rechte">11. Deine Rechte</h2>
+    <p>Nach der DSGVO hast du gegenüber einem Verantwortlichen das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit (Art. 15 bis 20 DSGVO). Dein Widerspruchsrecht steht gesondert weiter unten.</p>
+    <p>Bei AboBlick gilt dabei eine Besonderheit: Die Daten, die du in die App einträgst, erreichen mich nie. Ich kann dir deshalb dazu keine Auskunft geben und nichts berichtigen oder löschen, denn ich habe diese Daten nicht. Du kannst sie jederzeit selbst auf deinem Gerät einsehen, ändern und löschen.</p>
+    <p>Soweit ich tatsächlich Daten von dir verarbeite, zum Beispiel weil du mir eine E-Mail geschrieben hast, kannst du deine Rechte jederzeit formlos geltend machen: per E-Mail an <a href="mailto:minski@web.de">minski@web.de</a>.</p>
+
+    <div class="objection">
+      <h3 id="widerspruch">Widerspruchsrecht</h3>
+      <p><strong>Soweit ich Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeite (E-Mail-Kontakt nach Abschnitt 8, Server-Protokolle dieser Seite nach Abschnitt 9), kannst du dieser Verarbeitung jederzeit aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben (Art. 21 DSGVO).</strong></p>
+      <p>Eine formlose E-Mail an <a href="mailto:minski@web.de">minski@web.de</a> genügt. Ich verarbeite die betroffenen Daten dann nicht mehr, es sei denn, es gibt zwingende schutzwürdige Gründe dafür oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.</p>
+    </div>
+
+    <p>Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, zum Beispiel bei der Behörde an deinem Wohnort (Art. 77 DSGVO).</p>
+  </section>
+
+  <section aria-labelledby="aenderungen">
+    <h2 id="aenderungen">12. Änderungen dieser Datenschutzerklärung</h2>
+    <p>Wenn sich die App oder die Rechtslage ändert, passe ich diese Datenschutzerklärung an. Es gilt die jeweils aktuelle Fassung auf dieser Seite; das Datum der letzten Änderung steht unten. Sollte eine künftige Version der App Daten anders verarbeiten als hier beschrieben, wird dieser Text vorher aktualisiert.</p>
+  </section>
+
+  <p class="stand"><strong>Stand:</strong> 4. Dezember 2026</p>
+
+  <section lang="en" aria-labelledby="english">
+    <h2 id="english">English summary</h2>
+    <p>This is a short summary of the German privacy policy above for the iPhone app “AboBlick”, a subscription tracker. The German text is the authoritative version.</p>
+    <ul>
+      <li><strong>No data collection.</strong> The app does not collect, transmit or share any personal data. The developer receives no data from the app.</li>
+      <li><strong>No account, no server, no network access.</strong> The app works entirely offline and makes no network requests.</li>
+      <li><strong>No tracking, no advertising, no analytics, no third-party SDKs.</strong></li>
+      <li><strong>Local storage.</strong> Subscription entries (name, price, billing cycle, category, first billing date, reminder preference, paused state, notes) and a few settings (currency, list sort order, a short log of scheduled reminders) are stored locally on the device, in the app’s own storage and in storage shared with the app’s widget. The app itself sends them nowhere.</li>
+      <li><strong>Local notifications only.</strong> Renewal reminders are scheduled on the device. No push notification service is used. Depending on the user’s iOS settings, iOS may show them on the Lock Screen and on a paired Apple Watch. Permission can be withdrawn at any time in iOS Settings.</li>
+      <li><strong>Backups.</strong> The app does not sync via iCloud. Its data is stored in a location that iOS includes in device backups by default, so entries may be part of the user’s own iCloud or computer backup, as controlled by the user’s Apple settings.</li>
+      <li><strong>Apple.</strong> Apple processes data as an independent controller when the app is downloaded from the App Store. If users have opted in to share analytics with app developers, Apple may provide the developer with crash and usage reports that, according to Apple, do not personally identify users.</li>
+      <li><strong>Deleting data.</strong> Users can delete individual entries in the app or remove everything by deleting the app.</li>
+      <li><strong>Email contact.</strong> If a user emails the developer, the email address and message are used only to answer the request (legitimate interest, Art. 6(1)(f) GDPR). The developer’s email provider processes the message as a recipient; see section 8 of the German text.</li>
+      <li><strong>This web page</strong> uses no cookies, scripts, trackers or third-party resources. The hosting provider processes technically necessary connection data (such as the IP address) to deliver the page; see section 9 of the German text.</li>
+      <li><strong>Right to object.</strong> Where data is processed on the basis of legitimate interests (email contact, server logs of this page), users may object at any time on grounds relating to their particular situation (Art. 21 GDPR) by sending an email to <a href="mailto:minski@web.de">minski@web.de</a>.</li>
+    </ul>
+    <p>Controller and contact: Sascha Voirin, <a href="mailto:minski@web.de">minski@web.de</a>. Last updated: 4 December 2026.</p>
+  </section>
+</main>
+
+<footer>
+  <p><a href="../hilfe/index.html">Hilfe und Kontakt</a> · <a href="../hilfe/index.html#impressum">Impressum</a></p>
+</footer>
+
+</body>
+</html>
